@@ -243,7 +243,7 @@ if (typedElement) {
       "Full Stack Developer",
       "Python Developer",
       "Backend Developer",
-      "Django Developer",
+      "React Developer",
       "FastAPI Developer",
     ],
 
